@@ -1,5 +1,5 @@
 """Carousel görselleri (1080x1350) ve Reels videosu (1080x1920) üretir."""
-import subprocess
+import os, subprocess, time
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 FONTLAR = ["/usr/share/fonts/truetype/dejavu/DejaVuSans{}.ttf", "/usr/share/fonts/dejavu/DejaVuSans{}.ttf"]
@@ -45,6 +45,29 @@ def kartlar(p, h):
     liste += [("Numaran sende kalsın", "Detaylar profildeki bağlantıda.", MOR)]
     return [kart(a, b, f"{i}/{len(liste)}" if h == 1350 else "", h, z) for i, (a, b, z) in enumerate(liste, 1)]
 
+def seslendir(metin, yol):
+    """Türkçe seslendirme. Servis yanıt vermezse video sadece müzikle çıkar."""
+    for deneme in range(3):
+        try:
+            import edge_tts
+            edge_tts.Communicate(metin, os.getenv("SES") or "tr-TR-EmelNeural").save_sync(str(yol))
+            return True
+        except Exception as e:
+            print("Seslendirme hatası:", type(e).__name__, e)
+            time.sleep(5)
+    return False
+
+def sure(yol):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                          "-of", "csv=p=0", str(yol)]))
+
+def muzik():
+    """Telifsiz fon müziği: kodla üretilen basit bir arpej."""
+    n = "mod(floor(t*3),8)"
+    nota = f"(eq({n},1)+eq({n},7))*4+(eq({n},2)+eq({n},6))*7+eq({n},3)*12+eq({n},4)*11+eq({n},5)*9"
+    f = f"220*pow(2,({nota}-5*eq(mod(floor(t*3/8),4),2)-4*eq(mod(floor(t*3/8),4),1))/12)"
+    return f"aevalsrc='0.5*sin(2*PI*{f}*t)*exp(-7*mod(t,1/3))+0.15*sin(2*PI*110*t)':s=48000"
+
 def uret(p, tur, klasor):
     klasor = Path(klasor); klasor.mkdir(parents=True, exist_ok=True)
     h = 1350 if tur == "carousel" else 1920
@@ -53,13 +76,24 @@ def uret(p, tur, klasor):
         yol = klasor / f"{i}.jpg"; im.save(yol, quality=92); yollar.append(yol)
     if tur == "carousel":
         return [y.name for y in yollar]
-    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-    for y in yollar:
-        cmd += ["-loop", "1", "-framerate", "30", "-t", "3", "-i", str(y)]
-    n = len(yollar)
-    cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex",
-            "".join(f"[{i}:v]" for i in range(n)) + f"concat=n={n}:v=1:a=0,format=yuv420p[v]",
-            "-map", "[v]", "-map", f"{n}:a", "-t", str(3 * n), "-c:v", "libx264", "-c:a", "aac",
-            "-movflags", "+faststart", str(klasor / "reels.mp4")]
-    subprocess.run(cmd, check=True)
+    metinler = [p["title"]] + [f"{a.rstrip('.?!')}. {b}" for a, b in p["slides"]]
+    metinler += ["Numaran sende kalsın. Detaylar profildeki bağlantıda."]
+    parcalar = []
+    for i, (gorsel, metin) in enumerate(zip(yollar, metinler), 1):
+        ses, parca = klasor / f"ses{i}.mp3", klasor / f"parca{i}.mp4"
+        var = seslendir(metin, ses)
+        t = sure(ses) + 0.6 if var else 3.0
+        girdi = ["-i", str(ses)] if var else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-i", str(gorsel),
+                        *girdi, "-af", "apad", "-t", f"{t:.2f}", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-ar", "48000", "-ac", "2", str(parca)], check=True)
+        parcalar.append(parca)
+    liste = klasor / "liste.txt"
+    liste.write_text("".join(f"file '{x.name}'\n" for x in parcalar))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(liste),
+                    "-f", "lavfi", "-i", muzik(), "-filter_complex",
+                    "[1:a]volume=0.12,aformat=channel_layouts=stereo[m];"
+                    "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+                    "-movflags", "+faststart", str(klasor / "reels.mp4")], check=True)
     return ["reels.mp4"]

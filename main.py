@@ -20,7 +20,7 @@ def bugun():
 def uret():
     d, t = oku(), bugun()
     p = icerik.sec(d, str(t))
-    tur = os.getenv("TUR") or ("reels" if t.weekday() in (1, 3, 5) else "carousel")
+    tur = os.getenv("TUR") or "reels"  # ses yalnızca Reels'te olur
     dosyalar = gorsel.uret(p, tur, f"public/{t}")
     aciklama = f"{p['caption']}\n\nbotsms.com.tr\n\n{icerik.HASHTAGS}"
     PLAN.write_text(json.dumps({"tarih": str(t), "konu": p["id"], "baslik": p["title"], "tur": tur,
