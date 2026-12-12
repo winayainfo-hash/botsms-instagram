@@ -1,0 +1,55 @@
+name: Gunluk paylasim
+on:
+  schedule:
+    - cron: "23 17 * * *"
+  workflow_dispatch:
+    inputs:
+      deneme:
+        description: "Deneme (yayınlamadan sadece üret)"
+        type: boolean
+        default: true
+      tur:
+        description: "Tür"
+        type: choice
+        options: ["", "carousel", "reels"]
+concurrency: gunluk
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TUR: ${{ inputs.tur }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - run: python main.py uret
+      - uses: actions/upload-artifact@v4
+        with: { name: onizleme, path: public }
+      - if: ${{ !inputs.deneme }}
+        uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - if: ${{ !inputs.deneme }}
+        id: pages
+        uses: actions/deploy-pages@v4
+      - if: ${{ !inputs.deneme }}
+        run: python main.py yayinla
+        env:
+          MEDIA_BASE_URL: ${{ steps.pages.outputs.page_url }}
+      - if: ${{ !inputs.deneme }}
+        run: python main.py rapor
+      - if: ${{ !inputs.deneme }}
+        run: |
+          git config user.name "botsms-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/durum.json RAPOR.md
+          git diff --cached --quiet || (git commit -m "Gunluk kayit" && git push)
