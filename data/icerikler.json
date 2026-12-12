@@ -1,0 +1,192 @@
+[
+ {
+  "id": "nedir",
+  "title": "Sanal numara nedir?",
+  "slides": [
+   [
+    "Fiziksel SIM yok",
+    "İnternet üzerinden çalışan bir telefon numarasıdır."
+   ],
+   [
+    "Ne işe yarar?",
+    "SMS onay kodunu panelinden görürsün."
+   ],
+   [
+    "Neden?",
+    "Kişisel numaranı her siteye vermek zorunda kalmazsın."
+   ]
+  ],
+  "caption": "Sanal numarayı 3 kartta anlattık."
+ },
+ {
+  "id": "adimlar",
+  "title": "3 adımda SMS onayı",
+  "slides": [
+   [
+    "1. Üye ol",
+    "Hesabını aç ve bakiye yükle."
+   ],
+   [
+    "2. Seç",
+    "Servisi ve ülkeyi belirle."
+   ],
+   [
+    "3. Kodu al",
+    "SMS kodu panelinde görünür."
+   ]
+  ],
+  "caption": "Süreç bu kadar sade."
+ },
+ {
+  "id": "gizlilik",
+  "title": "Numaranı kime veriyorsun?",
+  "slides": [
+   [
+    "Her form bir iz",
+    "Numaran farklı veritabanlarına kaydolur."
+   ],
+   [
+    "Sızıntı riski",
+    "Bir site ihlale uğrarsa numaran da açığa çıkabilir."
+   ],
+   [
+    "Ayrı tut",
+    "Kişisel hattını sadece güvendiklerinle paylaş."
+   ]
+  ],
+  "caption": "Telefon numaran da kişisel verindir."
+ },
+ {
+  "id": "spam",
+  "title": "Yine mi reklam SMS'i?",
+  "slides": [
+   [
+    "Kaynak",
+    "Verdiğin numara pazarlama listelerine girebilir."
+   ],
+   [
+    "Önlem",
+    "Gereksiz yerlerde kişisel numaranı paylaşma."
+   ],
+   [
+    "Alternatif",
+    "Tek seferlik onaylar için sanal numara kullan."
+   ]
+  ],
+  "caption": "Spam'i azaltmanın yolu numaranı korumaktan geçer."
+ },
+ {
+  "id": "iade",
+  "title": "Kod gelmezse ne olur?",
+  "slides": [
+   [
+    "Bekle",
+    "Kodun panele düşmesini takip et."
+   ],
+   [
+    "İptal",
+    "Kod gelmezse işlemi iptal edebilirsin."
+   ],
+   [
+    "İade",
+    "Tutar bakiyene döner. Şartlar sitemizde."
+   ]
+  ],
+  "caption": "İade koşulları için siteye göz at."
+ },
+ {
+  "id": "odeme",
+  "title": "Bakiye nasıl yüklenir?",
+  "slides": [
+   [
+    "Havale / EFT",
+    "Banka üzerinden bakiye ekle."
+   ],
+   [
+    "Kripto",
+    "USDT ile de yükleme yapabilirsin."
+   ],
+   [
+    "Sonra",
+    "Bakiyeni dilediğin serviste kullan."
+   ]
+  ],
+  "caption": "Ödeme seçenekleri kısaca burada."
+ },
+ {
+  "id": "ulkeler",
+  "title": "Ülkeni kendin seç",
+  "slides": [
+   [
+    "Geniş liste",
+    "Farklı ülkelerden numara seçenekleri var."
+   ],
+   [
+    "Fiyat",
+    "Fiyat ülkeye ve servise göre değişir."
+   ],
+   [
+    "Panel",
+    "Güncel durumu panelden görürsün."
+   ]
+  ],
+  "caption": "İhtiyacına uygun ülkeyi seç."
+ },
+ {
+  "id": "tek",
+  "title": "Tek kullanımlık ne demek?",
+  "slides": [
+   [
+    "Bir onay",
+    "Numara tek bir doğrulama içindir."
+   ],
+   [
+    "Kalıcı değil",
+    "Sonradan aynı numaraya kod alamayabilirsin."
+   ],
+   [
+    "Dikkat",
+    "Önemli hesaplarında kalıcı numaranı kullan."
+   ]
+  ],
+  "caption": "Almadan önce bunu bil."
+ },
+ {
+  "id": "guvenlik",
+  "title": "Bu hesaplarda kullanma",
+  "slides": [
+   [
+    "Banka",
+    "Banka ve ödeme hesaplarında kendi hattını kullan."
+   ],
+   [
+    "Resmi işlemler",
+    "e-Devlet gibi yerlerde sanal numara kullanma."
+   ],
+   [
+    "Kurtarma",
+    "Kaybetmek istemediğin hesaba kalıcı numara ekle."
+   ]
+  ],
+  "caption": "Güvenliğin için dürüst bir hatırlatma."
+ },
+ {
+  "id": "kod",
+  "title": "Onay kodunu paylaşma",
+  "slides": [
+   [
+    "Kural",
+    "SMS kodunu kimseye söyleme."
+   ],
+   [
+    "Dolandırıcılık",
+    "'Kod yanlışlıkla sana geldi' diyene inanma."
+   ],
+   [
+    "Koru",
+    "İki adımlı doğrulamayı aç."
+   ]
+  ],
+  "caption": "Bu bilgiyi bir arkadaşına da gönder."
+ }
+]
