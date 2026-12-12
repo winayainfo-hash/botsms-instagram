@@ -188,5 +188,879 @@
    ]
   ],
   "caption": "Bu bilgiyi bir arkadaşına da gönder."
+ },
+ {
+  "id": "kargo",
+  "title": "Kargo SMS'i tuzağı",
+  "slides": [
+   [
+    "Mesaj",
+    "\"Paketin bekliyor\" diyen bağlantılara hemen tıklama."
+   ],
+   [
+    "Kontrol",
+    "Takip numarasını kargo firmasının kendi sitesinden sorgula."
+   ],
+   [
+    "Kart bilgisi",
+    "Küçük ücret bahanesiyle kart isteyen sayfaya girme."
+   ]
+  ],
+  "caption": "Kargo SMS'i tuzağı Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "odul",
+  "title": "\"Ödül kazandın\" mesajı",
+  "slides": [
+   [
+    "Şüphe",
+    "Katılmadığın bir çekilişi kazanamazsın."
+   ],
+   [
+    "Bağlantı",
+    "Gelen linke tıklamadan mesajı sil."
+   ],
+   [
+    "Bildir",
+    "Operatörüne şikâyet ederek başkalarını da koru."
+   ]
+  ],
+  "caption": "\"Ödül kazandın\" mesajı Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "simkart",
+  "title": "SIM kart kopyalama riski",
+  "slides": [
+   [
+    "Belirti",
+    "Hattın aniden çekmiyorsa dikkatli ol."
+   ],
+   [
+    "Hemen ara",
+    "Operatörünle başka bir telefondan iletişime geç."
+   ],
+   [
+    "Güçlendir",
+    "Mümkünse SMS yerine doğrulama uygulaması kullan."
+   ]
+  ],
+  "caption": "SIM kart kopyalama riski Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "2fa",
+  "title": "İki adımlı doğrulama",
+  "slides": [
+   [
+    "Nedir?",
+    "Şifreye ek ikinci bir güvenlik adımıdır."
+   ],
+   [
+    "Uygulama",
+    "Doğrulama uygulamaları SMS'ten daha güvenlidir."
+   ],
+   [
+    "Yedek kod",
+    "Yedek kodlarını güvenli bir yere not et."
+   ]
+  ],
+  "caption": "İki adımlı doğrulama Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sifre",
+  "title": "Güçlü şifre nasıl olur?",
+  "slides": [
+   [
+    "Uzunluk",
+    "Uzun bir parola cümlesi kısa ve karmaşık olandan iyidir."
+   ],
+   [
+    "Tekil",
+    "Her hesapta farklı şifre kullan."
+   ],
+   [
+    "Kasa",
+    "Şifre yöneticisi hepsini senin için hatırlar."
+   ]
+  ],
+  "caption": "Güçlü şifre nasıl olur? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "oltalama",
+  "title": "Oltalama nasıl anlaşılır?",
+  "slides": [
+   [
+    "Acele",
+    "\"Hemen yap\" baskısı bir uyarı işaretidir."
+   ],
+   [
+    "Adres",
+    "Alan adındaki küçük harf oyunlarına bak."
+   ],
+   [
+    "Bilgi",
+    "Şifreni mesajla isteyene verme."
+   ]
+  ],
+  "caption": "Oltalama nasıl anlaşılır? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "wifi",
+  "title": "Açık Wi-Fi'da dikkat",
+  "slides": [
+   [
+    "Risk",
+    "Herkese açık ağlarda trafiğin izlenebilir."
+   ],
+   [
+    "Kaçın",
+    "Bu ağlarda ödeme ve hassas giriş yapma."
+   ],
+   [
+    "Alternatif",
+    "Önemli işlerde mobil veriyi tercih et."
+   ]
+  ],
+  "caption": "Açık Wi-Fi'da dikkat Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "izinler",
+  "title": "Uygulama izinlerini kontrol et",
+  "slides": [
+   [
+    "Rehber",
+    "Her uygulamanın rehberine erişmesi gerekmez."
+   ],
+   [
+    "Konum",
+    "Konumu sadece kullanırken aç."
+   ],
+   [
+    "Temizlik",
+    "Kullanmadığın uygulamaları sil."
+   ]
+  ],
+  "caption": "Uygulama izinlerini kontrol et Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sizinti",
+  "title": "Verin sızdı mı?",
+  "slides": [
+   [
+    "Kontrol",
+    "E-postanı bilinen sızıntı kontrol sitelerinde arat."
+   ],
+   [
+    "Değiştir",
+    "Etkilenen hesabın şifresini yenile."
+   ],
+   [
+    "İzle",
+    "Tanımadığın girişler için uyarıları aç."
+   ]
+  ],
+  "caption": "Verin sızdı mı? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "ilan",
+  "title": "İlan sitesinde numaran",
+  "slides": [
+   [
+    "Görünürlük",
+    "İlandaki numarayı herkes görebilir."
+   ],
+   [
+    "Mesajlaşma",
+    "Varsa site içi mesajlaşmayı kullan."
+   ],
+   [
+    "Kapora",
+    "Görmediğin ürün için kapora gönderme."
+   ]
+  ],
+  "caption": "İlan sitesinde numaran Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "anket",
+  "title": "Ankete numara vermeden önce",
+  "slides": [
+   [
+    "Soru",
+    "Bu anket numaranı neden istiyor?"
+   ],
+   [
+    "Metin",
+    "Aydınlatma metnini oku."
+   ],
+   [
+    "Hayır de",
+    "Gerekli değilse numaranı yazma."
+   ]
+  ],
+  "caption": "Ankete numara vermeden önce Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "wifiportal",
+  "title": "Kafede Wi-Fi ve numara",
+  "slides": [
+   [
+    "Form",
+    "Bazı ağlar bağlanmak için numara ister."
+   ],
+   [
+    "İzin kutusu",
+    "Pazarlama izni kutusunu işaretlemek zorunda mısın, bak."
+   ],
+   [
+    "Seçim",
+    "Güvenmediğin ağa bağlanma."
+   ]
+  ],
+  "caption": "Kafede Wi-Fi ve numara Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "iys",
+  "title": "Reklam SMS'ini durdurmak",
+  "slides": [
+   [
+    "İYS",
+    "İleti Yönetim Sistemi'nden izinlerini görebilirsin."
+   ],
+   [
+    "Ret",
+    "İstemediğin markaların iznini kaldır."
+   ],
+   [
+    "Takip",
+    "Yeni izin verirken kutuları oku."
+   ]
+  ],
+  "caption": "Reklam SMS'ini durdurmak Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "kvkk",
+  "title": "Numaran için hakların var",
+  "slides": [
+   [
+    "Sor",
+    "Şirkete verini nereden aldığını sorabilirsin."
+   ],
+   [
+    "Sil",
+    "Şartlar uygunsa silinmesini isteyebilirsin."
+   ],
+   [
+    "Başvur",
+    "Yanıt alamazsan KVKK Kurumu'na başvurabilirsin."
+   ]
+  ],
+  "caption": "Numaran için hakların var Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "aramalar",
+  "title": "Bilinmeyen numara arıyor",
+  "slides": [
+   [
+    "Sakin ol",
+    "Geri aramadan önce numarayı araştır."
+   ],
+   [
+    "Resmi ses",
+    "Kendini polis veya savcı diye tanıtıp para isteyene inanma."
+   ],
+   [
+    "Kapat",
+    "Şüphedeysen kapat, kurumu kendin ara."
+   ]
+  ],
+  "caption": "Bilinmeyen numara arıyor Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "whatsapp",
+  "title": "WhatsApp hesabını koru",
+  "slides": [
+   [
+    "PIN",
+    "Ayarlardan iki adımlı doğrulamayı aç."
+   ],
+   [
+    "Kod",
+    "Gelen 6 haneli kodu kimseye söyleme."
+   ],
+   [
+    "Cihazlar",
+    "Bağlı cihazları düzenli kontrol et."
+   ]
+  ],
+  "caption": "WhatsApp hesabını koru Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "instaguv",
+  "title": "Instagram hesabını koru",
+  "slides": [
+   [
+    "2 adım",
+    "İki adımlı doğrulamayı aç."
+   ],
+   [
+    "Destek tuzağı",
+    "Mesajla şifre isteyen \"destek ekibine\" inanma."
+   ],
+   [
+    "Oturumlar",
+    "Tanımadığın cihazlardan çıkış yap."
+   ]
+  ],
+  "caption": "Instagram hesabını koru Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "telegram",
+  "title": "Telegram'da numara gizliliği",
+  "slides": [
+   [
+    "Ayar",
+    "Gizlilik bölümünden numaranı kimin göreceğini seç."
+   ],
+   [
+    "Kullanıcı adı",
+    "Numara yerine kullanıcı adını paylaş."
+   ],
+   [
+    "Gruplar",
+    "Seni kimin gruba ekleyebileceğini sınırla."
+   ]
+  ],
+  "caption": "Telegram'da numara gizliliği Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "eposta",
+  "title": "İkinci bir e-posta kullan",
+  "slides": [
+   [
+    "Ayır",
+    "Alışveriş ve üyelikler için ayrı adres aç."
+   ],
+   [
+    "Ana adres",
+    "Önemli hesaplarını ayrı tut."
+   ],
+   [
+    "Fayda",
+    "Gereksiz postalar tek yerde toplanır."
+   ]
+  ],
+  "caption": "İkinci bir e-posta kullan Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "ayakizi",
+  "title": "Dijital ayak izin",
+  "slides": [
+   [
+    "Ara",
+    "Kendi adını ve numaranı arama motorunda arat."
+   ],
+   [
+    "Kapat",
+    "Eski ve kullanmadığın hesapları sil."
+   ],
+   [
+    "Az paylaş",
+    "Profilinde telefon numarası bırakma."
+   ]
+  ],
+  "caption": "Dijital ayak izin Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "eskihat",
+  "title": "Numara değiştirince dikkat",
+  "slides": [
+   [
+    "Hesaplar",
+    "Eski numarana bağlı hesapları güncelle."
+   ],
+   [
+    "Sebep",
+    "Kapanan numaralar başkasına verilebilir."
+   ],
+   [
+    "Liste",
+    "Önce e-posta ve sosyal hesaplardan başla."
+   ]
+  ],
+  "caption": "Numara değiştirince dikkat Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "telefonkayip",
+  "title": "Telefonun kaybolursa",
+  "slides": [
+   [
+    "Kilit",
+    "Bul ve kilitle özelliğini önceden aç."
+   ],
+   [
+    "Hat",
+    "Operatörünü arayıp hattı kapattır."
+   ],
+   [
+    "Şifreler",
+    "Önemli hesapların şifresini değiştir."
+   ]
+  ],
+  "caption": "Telefonun kaybolursa Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "kilit",
+  "title": "Ekran kilidin yeterli mi?",
+  "slides": [
+   [
+    "PIN",
+    "En az 6 haneli bir kod seç."
+   ],
+   [
+    "SIM PIN",
+    "SIM kartına da PIN koy."
+   ],
+   [
+    "Bildirim",
+    "Kilit ekranında SMS içeriğini gizle."
+   ]
+  ],
+  "caption": "Ekran kilidin yeterli mi? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "guncelleme",
+  "title": "Güncellemeyi erteleme",
+  "slides": [
+   [
+    "Neden?",
+    "Güncellemeler güvenlik açıklarını kapatır."
+   ],
+   [
+    "Otomatik",
+    "Otomatik güncellemeyi aç."
+   ],
+   [
+    "Kaynak",
+    "Uygulamayı resmi mağazadan indir."
+   ]
+  ],
+  "caption": "Güncellemeyi erteleme Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "qr",
+  "title": "QR kodu okutmadan önce",
+  "slides": [
+   [
+    "Bak",
+    "Kodun üzerine etiket yapıştırılmış mı kontrol et."
+   ],
+   [
+    "Adres",
+    "Açılan bağlantıyı önce oku."
+   ],
+   [
+    "Ödeme",
+    "Şüpheli sayfaya kart bilgisi girme."
+   ]
+  ],
+  "caption": "QR kodu okutmadan önce Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "is",
+  "title": "İş ilanı dolandırıcılığı",
+  "slides": [
+   [
+    "Vaat",
+    "Az işe çok para vaadine dikkat et."
+   ],
+   [
+    "Ücret",
+    "İşe girmek için para isteyene ödeme yapma."
+   ],
+   [
+    "Belge",
+    "Kimlik fotoğrafını rastgele gönderme."
+   ]
+  ],
+  "caption": "İş ilanı dolandırıcılığı Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "kimlik",
+  "title": "Kimlik fotoğrafı paylaşma",
+  "slides": [
+   [
+    "Risk",
+    "Kimlik görselin adına işlem için kullanılabilir."
+   ],
+   [
+    "Sor",
+    "Gerçekten gerekli mi, neden isteniyor?"
+   ],
+   [
+    "Not düş",
+    "Zorunluysa üzerine amaç ve tarih yaz."
+   ]
+  ],
+  "caption": "Kimlik fotoğrafı paylaşma Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "cocuk",
+  "title": "Ailende numara güvenliği",
+  "slides": [
+   [
+    "Konuş",
+    "Yakınlarına kod paylaşmamayı anlat."
+   ],
+   [
+    "Aile şifresi",
+    "Acil para isteklerini doğrulamak için bir parola belirleyin."
+   ],
+   [
+    "Ara",
+    "Mesaja değil, bildiğin numaraya güven."
+   ]
+  ],
+  "caption": "Ailende numara güvenliği Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sesklon",
+  "title": "Ses taklidine dikkat",
+  "slides": [
+   [
+    "Yapay zeka",
+    "Sesler artık taklit edilebiliyor."
+   ],
+   [
+    "Doğrula",
+    "Para isteyen yakınını kapatıp kendin ara."
+   ],
+   [
+    "Parola",
+    "Ailece bir güvenlik sözcüğü seçin."
+   ]
+  ],
+  "caption": "Ses taklidine dikkat Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "destek",
+  "title": "Gerçek destek ne istemez?",
+  "slides": [
+   [
+    "Şifre",
+    "Destek ekibi şifreni istemez."
+   ],
+   [
+    "Kod",
+    "SMS onay kodunu sormaz."
+   ],
+   [
+    "Uzaktan erişim",
+    "Tanımadığın kişiye ekranını açma."
+   ]
+  ],
+  "caption": "Gerçek destek ne istemez? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "bildirim",
+  "title": "SMS bildirimlerini gizle",
+  "slides": [
+   [
+    "Kilit ekranı",
+    "Onay kodları ekranda görünmesin."
+   ],
+   [
+    "Ayar",
+    "Bildirim önizlemesini kapat."
+   ],
+   [
+    "Sonuç",
+    "Yanındaki kişi kodunu okuyamaz."
+   ]
+  ],
+  "caption": "SMS bildirimlerini gizle Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "tarayici",
+  "title": "Tarayıcıda gizlilik",
+  "slides": [
+   [
+    "Bildirim",
+    "Her sitenin bildirim isteğini kabul etme."
+   ],
+   [
+    "Otomatik doldur",
+    "Kayıtlı numara ve kart bilgilerini gözden geçir."
+   ],
+   [
+    "Eklenti",
+    "Tanımadığın eklentileri kaldır."
+   ]
+  ],
+  "caption": "Tarayıcıda gizlilik Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "alisveris",
+  "title": "Online alışverişte numara",
+  "slides": [
+   [
+    "Üyelik",
+    "Varsa üye olmadan alışverişi değerlendir."
+   ],
+   [
+    "İzinler",
+    "Kampanya kutularını kontrol et."
+   ],
+   [
+    "Kart",
+    "Sanal kart ile limit belirle."
+   ]
+  ],
+  "caption": "Online alışverişte numara Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "uygdogrulama",
+  "title": "Doğrulama uygulaması nedir?",
+  "slides": [
+   [
+    "Kod üretir",
+    "Kodlar telefonunda oluşturulur."
+   ],
+   [
+    "Şebekesiz",
+    "Çekmese de çalışır."
+   ],
+   [
+    "Taşıma",
+    "Telefon değiştirmeden önce yedeğini al."
+   ]
+  ],
+  "caption": "Doğrulama uygulaması nedir? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "passkey",
+  "title": "Geçiş anahtarı nedir?",
+  "slides": [
+   [
+    "Passkey",
+    "Şifre yerine yüz, parmak izi veya PIN ile giriş."
+   ],
+   [
+    "Oltalama",
+    "Taklit sitelerde çalışmaz."
+   ],
+   [
+    "Dene",
+    "Destekleyen hesaplarında açabilirsin."
+   ]
+  ],
+  "caption": "Geçiş anahtarı nedir? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "kurtarma",
+  "title": "Hesap kurtarma ayarları",
+  "slides": [
+   [
+    "Güncel tut",
+    "Kurtarma e-postan ve numaran güncel olsun."
+   ],
+   [
+    "Kalıcı numara",
+    "Kurtarma için kendi hattını kullan."
+   ],
+   [
+    "Kontrol",
+    "Yılda birkaç kez gözden geçir."
+   ]
+  ],
+  "caption": "Hesap kurtarma ayarları Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "test",
+  "title": "Geliştiriciler için SMS testi",
+  "slides": [
+   [
+    "Senaryo",
+    "Kayıt akışını farklı ülke numarasıyla deneyebilirsin."
+   ],
+   [
+    "Ayrım",
+    "Test hesabını kişisel hattından ayır."
+   ],
+   [
+    "Kurallar",
+    "Test edilen platformun şartlarına uy."
+   ]
+  ],
+  "caption": "Geliştiriciler için SMS testi Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "kiminle",
+  "title": "Kime numara vermelisin?",
+  "slides": [
+   [
+    "Güven",
+    "Aile, banka ve resmi kurumlar için kendi hattın."
+   ],
+   [
+    "Düşün",
+    "Tanımadığın sitelere vermeden önce dur."
+   ],
+   [
+    "Alternatif",
+    "Basit onaylarda sanal numarayı değerlendir."
+   ]
+  ],
+  "caption": "Kime numara vermelisin? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sozluk",
+  "title": "Onay kodu (OTP) nedir?",
+  "slides": [
+   [
+    "Tek seferlik",
+    "Kısa süre geçerli bir doğrulama kodudur."
+   ],
+   [
+    "Amaç",
+    "Numaraya erişimin olduğunu gösterir."
+   ],
+   [
+    "Gizli",
+    "Kimseyle paylaşılmaz."
+   ]
+  ],
+  "caption": "Onay kodu (OTP) nedir? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sss-sure",
+  "title": "Kod ne kadar sürede gelir?",
+  "slides": [
+   [
+    "Değişir",
+    "Süre servise ve ülkeye göre farklılık gösterir."
+   ],
+   [
+    "Takip",
+    "Panel ekranından durumu izle."
+   ],
+   [
+    "Gelmezse",
+    "İptal ve iade şartlarına sitemizden bak."
+   ]
+  ],
+  "caption": "Kod ne kadar sürede gelir? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sss-secim",
+  "title": "Ülke seçerken ne bakılır?",
+  "slides": [
+   [
+    "Destek",
+    "Kullanacağın servis o ülkeyi kabul ediyor mu?"
+   ],
+   [
+    "Fiyat",
+    "Panelden güncel fiyatları karşılaştır."
+   ],
+   [
+    "Kural",
+    "Servisin kullanım şartlarını oku."
+   ]
+  ],
+  "caption": "Ülke seçerken ne bakılır? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sss-destek",
+  "title": "Takıldığında ne yapmalı?",
+  "slides": [
+   [
+    "Kontrol",
+    "Seçtiğin servis ve ülkeyi tekrar kontrol et."
+   ],
+   [
+    "Kayıt",
+    "İşlem ekranının görüntüsünü al."
+   ],
+   [
+    "Yaz",
+    "info@botsms.com.tr adresinden destek iste."
+   ]
+  ],
+  "caption": "Takıldığında ne yapmalı? Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "acikrehber",
+  "title": "Rehber yükleme isteği",
+  "slides": [
+   [
+    "Ne olur?",
+    "Uygulama tanıdıklarının numarasını da alabilir."
+   ],
+   [
+    "Reddet",
+    "Gerekmiyorsa izin verme."
+   ],
+   [
+    "Geri al",
+    "Ayarlardan izni sonradan kapat."
+   ]
+  ],
+  "caption": "Rehber yükleme isteği Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "profil",
+  "title": "Sosyal medyada numara",
+  "slides": [
+   [
+    "Biyografi",
+    "Kişisel numaranı herkese açık yazma."
+   ],
+   [
+    "Arama",
+    "\"Numaramla bulunabileyim\" ayarını kapat."
+   ],
+   [
+    "İş hattı",
+    "İşletmen için ayrı iletişim kanalı kullan."
+   ]
+  ],
+  "caption": "Sosyal medyada numara Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "sahibinden",
+  "title": "Güvenli ikinci el satış",
+  "slides": [
+   [
+    "Buluşma",
+    "Kalabalık ve güvenli bir yerde buluş."
+   ],
+   [
+    "Dekont",
+    "Dekonta değil hesabına geçen paraya bak."
+   ],
+   [
+    "Kod",
+    "Alıcıya hiçbir SMS kodu söyleme."
+   ]
+  ],
+  "caption": "Güvenli ikinci el satış Kaydet ve bir arkadaşınla paylaş."
+ },
+ {
+  "id": "yatirim",
+  "title": "Yatırım grubu tuzağı",
+  "slides": [
+   [
+    "Ekleme",
+    "İzinsiz eklendiğin gruptan çık."
+   ],
+   [
+    "Vaat",
+    "Garanti kazanç vaadi büyük uyarıdır."
+   ],
+   [
+    "Gizlilik",
+    "Gruplara eklenme ayarını kısıtla."
+   ]
+  ],
+  "caption": "Yatırım grubu tuzağı Kaydet ve bir arkadaşınla paylaş."
  }
 ]
