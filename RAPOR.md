@@ -1,9 +1,10 @@
 # BotSMS Instagram Raporu
 
-Güncelleme: 2026-12-13
+Güncelleme: 2026-12-15
 
 | Tarih | Tür | Başlık | Erişim | Görüntüleme | Kaydetme | Paylaşım | Beğeni | Yorum |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-15 | reels | "Ödül kazandın" mesajı | - | - | - | - | - | - |
 | 2026-12-13 | reels | Takıldığında ne yapmalı? | - | - | - | - | - | - |
 | 2026-12-12 | carousel | Kasada Numara Paylaşımı | - | - | - | - | - | - |
 | 2026-12-11 | reels | Ülkeni Seç, Numaranı Gizli Tut | - | - | - | - | - | - |
