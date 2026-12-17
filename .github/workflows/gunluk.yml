@@ -25,6 +25,7 @@ jobs:
     env:
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
       TUR: ${{ inputs.tur }}
     steps:
       - uses: actions/checkout@v4
