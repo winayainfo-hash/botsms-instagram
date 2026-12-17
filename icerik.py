@@ -36,15 +36,17 @@ Sadece JSON: {{"title": "en çok 45 karakter", "slides": [["en çok 30 karakter"
         return None
 
 def sec(durum, tarih):
-    """Daha önce paylaşılmamış bir konu döndürür."""
+    """Konuyu Gemini yazar (3 deneme). Yalnızca hepsi başarısız olursa hazır bankadan seçer."""
+    basliklar = [g.get("baslik") for g in durum["gonderiler"]]
+    for deneme in range(3):
+        yeni = yapay_zeka(basliklar)
+        if yeni:
+            print("Konu Gemini'den geldi.")
+            return {**yeni, "id": "yz-" + tarih}
+    print("UYARI: Gemini yanıt vermedi, hazır bankadan seçiliyor. GEMINI_API_KEY tanımlı mı?")
     banka = json.load(open("data/icerikler.json", encoding="utf-8"))
     idler = {g["konu"] for g in durum["gonderiler"]}
-    basliklar = [g.get("baslik") for g in durum["gonderiler"]]
-    yeni = yapay_zeka(basliklar + [p["title"] for p in banka])
-    if yeni:
-        return {**yeni, "id": "yz-" + tarih}
     kalan = [p for p in banka if p["id"] not in idler and p["title"] not in basliklar]
     if not kalan:
-        raise RuntimeError("Yeni konu kalmadı: data/icerikler.json dosyasına konu ekleyin veya GEMINI_API_KEY tanımlayın.")
-    print("Kalan yeni konu:", len(kalan) - 1)
+        raise RuntimeError("Gemini çalışmıyor ve banka bitti. GEMINI_API_KEY anahtarını kontrol edin.")
     return random.Random(tarih).choice(kalan)
