@@ -1,9 +1,10 @@
 # BotSMS Instagram Raporu
 
-Güncelleme: 2026-12-18
+Güncelleme: 2026-12-19
 
 | Tarih | Tür | Başlık | Erişim | Görüntüleme | Kaydetme | Paylaşım | Beğeni | Yorum |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | reels | Veri Sızıntısına Karşı Önlem | - | - | - | - | - | - |
 | 2026-12-18 | reels | Tek Seferlik Kayıtta Gizlilik | - | - | - | - | - | - |
 | 2026-12-17 | carousel | Kod ne kadar sürede gelir? | - | - | - | - | - | - |
 | 2026-12-16 | reels | Bu hesaplarda kullanma | - | - | - | - | - | - |
