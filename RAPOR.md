@@ -1,9 +1,10 @@
 # BotSMS Instagram Raporu
 
-Güncelleme: 2026-12-24
+Güncelleme: 2026-12-25
 
 | Tarih | Tür | Başlık | Erişim | Görüntüleme | Kaydetme | Paylaşım | Beğeni | Yorum |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-25 | reels | Gerçek destek ne istemez? | - | - | - | - | - | - |
 | 2026-12-24 | reels | İndirim İçin Numaranı Paylaşma | - | - | - | - | - | - |
 | 2026-12-23 | reels | WhatsApp hesabını koru | - | - | - | - | - | - |
 | 2026-12-20 | reels | İş ilanı dolandırıcılığı | - | - | - | - | - | - |
