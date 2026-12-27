@@ -1,9 +1,10 @@
 # BotSMS Instagram Raporu
 
-Güncelleme: 2026-12-26
+Güncelleme: 2026-12-27
 
 | Tarih | Tür | Başlık | Erişim | Görüntüleme | Kaydetme | Paylaşım | Beğeni | Yorum |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-27 | reels | SIM kart kopyalama riski | - | - | - | - | - | - |
 | 2026-12-26 | reels | Ekran kilidin yeterli mi? | - | - | - | - | - | - |
 | 2026-12-25 | reels | Gerçek destek ne istemez? | - | - | - | - | - | - |
 | 2026-12-24 | reels | İndirim İçin Numaranı Paylaşma | - | - | - | - | - | - |
