@@ -1,9 +1,10 @@
 # BotSMS Instagram Raporu
 
-Güncelleme: 2026-12-28
+Güncelleme: 2026-12-29
 
 | Tarih | Tür | Başlık | Erişim | Görüntüleme | Kaydetme | Paylaşım | Beğeni | Yorum |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-29 | reels | Ailende numara güvenliği | - | - | - | - | - | - |
 | 2026-12-28 | reels | Ankete numara vermeden önce | - | - | - | - | - | - |
 | 2026-12-27 | reels | SIM kart kopyalama riski | - | - | - | - | - | - |
 | 2026-12-26 | reels | Ekran kilidin yeterli mi? | - | - | - | - | - | - |
