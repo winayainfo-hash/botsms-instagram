@@ -1,9 +1,10 @@
 # BotSMS Instagram Raporu
 
-Güncelleme: 2026-12-31
+Güncelleme: 2027-01-01
 
 | Tarih | Tür | Başlık | Erişim | Görüntüleme | Kaydetme | Paylaşım | Beğeni | Yorum |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-01 | reels | İkinci El İlanda Numaranı Koru | - | - | - | - | - | - |
 | 2026-12-31 | reels | Kargo SMS'i tuzağı | - | - | - | - | - | - |
 | 2026-12-29 | reels | Ailende numara güvenliği | - | - | - | - | - | - |
 | 2026-12-28 | reels | Ankete numara vermeden önce | - | - | - | - | - | - |
